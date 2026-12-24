@@ -2,6 +2,8 @@
 
 **Measuring skin-tone representation in dermatology image datasets.**
 
+Our full process: https://mlskintone.vercel.app/ 
+
 Dermatology AI models perform worse on darker skin, partly because the datasets they learn from are unlabeled for skin tone and heavily skewed toward lighter skin. This project builds the measurement side of that problem: an **auditor** that takes a dermatology dataset and reports how skin tones are represented in it, using continuous **ITA** (Individual Typology Angle) as the primary measure, with **Fitzpatrick type** kept for compatibility.
 
 It is deliberately *not* a diagnostic tool. The goal is a validator dermatologists can check.
